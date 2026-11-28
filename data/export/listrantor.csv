@@ -1,46 +1,46 @@
 id,collected_at,rate_date,bank,period_key,period_label,rate,source_url
-19697,2026-11-28T13:48:54.948724,2026-11-28,Danske Bank,1_ar,1 år,3.54,https://www.finansportalen.se/bolan/
-19698,2026-11-28T13:48:54.949872,2026-11-28,Danske Bank,2_ar,2 år,3.84,https://www.finansportalen.se/bolan/
-19699,2026-11-28T13:48:50.676973,2026-11-28,Danske Bank,3_ar,3 år,3.54,https://www.compricer.se/bolan/
-19696,2026-11-28T13:48:54.947511,2026-11-28,Danske Bank,3_man,3 månader,4.09,https://www.finansportalen.se/bolan/
-19700,2026-11-28T13:48:50.678166,2026-11-28,Danske Bank,5_ar,5 år,3.71,https://www.compricer.se/bolan/
-19737,2026-11-28T13:48:54.956351,2026-11-28,Handelsbanken,1_ar,1 år,3.69,https://www.finansportalen.se/bolan/
-19738,2026-11-28T13:48:54.957686,2026-11-28,Handelsbanken,2_ar,2 år,3.94,https://www.finansportalen.se/bolan/
-19736,2026-11-28T13:48:54.954870,2026-11-28,Handelsbanken,3_man,3 månader,4.19,https://www.finansportalen.se/bolan/
-19692,2026-11-28T13:48:54.937951,2026-11-28,Hypoteket,1_ar,1 år,3.99,https://www.finansportalen.se/bolan/
-19693,2026-11-28T13:48:54.939109,2026-11-28,Hypoteket,2_ar,2 år,4.3,https://www.finansportalen.se/bolan/
-19694,2026-11-28T13:48:50.670668,2026-11-28,Hypoteket,3_ar,3 år,3.64,https://www.compricer.se/bolan/
-19691,2026-11-28T13:48:54.936790,2026-11-28,Hypoteket,3_man,3 månader,3.41,https://www.finansportalen.se/bolan/
-19695,2026-11-28T13:48:50.672082,2026-11-28,Hypoteket,5_ar,5 år,3.73,https://www.compricer.se/bolan/
-19725,2026-11-28T13:48:54.941635,2026-11-28,ICA Banken,1_ar,1 år,4.19,https://www.finansportalen.se/bolan/
-19726,2026-11-28T13:48:54.942802,2026-11-28,ICA Banken,2_ar,2 år,4.69,https://www.finansportalen.se/bolan/
-19724,2026-11-28T13:48:54.940354,2026-11-28,ICA Banken,3_man,3 månader,3.73,https://www.finansportalen.se/bolan/
-19743,2026-11-28T13:48:54.964240,2026-11-28,Länsförsäkringar,1_ar,1 år,3.74,https://www.finansportalen.se/bolan/
-19744,2026-11-28T13:48:54.965538,2026-11-28,Länsförsäkringar,2_ar,2 år,3.99,https://www.finansportalen.se/bolan/
-19742,2026-11-28T13:48:54.962830,2026-11-28,Länsförsäkringar,3_man,3 månader,4.19,https://www.finansportalen.se/bolan/
-19719,2026-11-28T13:48:54.934264,2026-11-28,SBAB,1_ar,1 år,3.72,https://www.finansportalen.se/bolan/
-19720,2026-11-28T13:48:54.935532,2026-11-28,SBAB,2_ar,2 år,3.94,https://www.finansportalen.se/bolan/
-19718,2026-11-28T13:48:54.932986,2026-11-28,SBAB,3_man,3 månader,3.37,https://www.finansportalen.se/bolan/
-19711,2026-11-28T13:48:54.960119,2026-11-28,SEB,1_ar,1 år,3.64,https://www.finansportalen.se/bolan/
-19712,2026-11-28T13:48:54.961545,2026-11-28,SEB,2_ar,2 år,3.89,https://www.finansportalen.se/bolan/
-19713,2026-11-28T13:48:50.694942,2026-11-28,SEB,3_ar,3 år,3.47,https://www.compricer.se/bolan/
-19710,2026-11-28T13:48:54.958928,2026-11-28,SEB,3_man,3 månader,4.19,https://www.finansportalen.se/bolan/
-19714,2026-11-28T13:48:50.696245,2026-11-28,SEB,5_ar,5 år,3.66,https://www.compricer.se/bolan/
-19687,2026-11-28T13:48:54.945123,2026-11-28,Skandia,1_ar,1 år,4.25,https://www.finansportalen.se/bolan/
-19688,2026-11-28T13:48:54.946380,2026-11-28,Skandia,2_ar,2 år,4.47,https://www.finansportalen.se/bolan/
-19689,2026-11-28T13:48:50.663924,2026-11-28,Skandia,3_ar,3 år,3.75,https://www.compricer.se/bolan/
-19686,2026-11-28T13:48:54.943962,2026-11-28,Skandia,3_man,3 månader,3.8,https://www.finansportalen.se/bolan/
-19690,2026-11-28T13:48:50.665306,2026-11-28,Skandia,5_ar,5 år,3.76,https://www.compricer.se/bolan/
-19701,2026-11-28T13:48:54.930399,2026-11-28,Stabelo,1_ar,1 år,3.18,https://www.finansportalen.se/bolan/
-19702,2026-11-28T13:48:54.931712,2026-11-28,Stabelo,2_ar,2 år,3.57,https://www.finansportalen.se/bolan/
-19703,2026-11-28T13:48:50.682320,2026-11-28,Stabelo,3_ar,3 år,3.47,https://www.compricer.se/bolan/
-19685,2026-11-28T13:48:54.928568,2026-11-28,Stabelo,3_man,3 månader,2.9,https://www.finansportalen.se/bolan/
-19704,2026-11-28T13:48:50.683596,2026-11-28,Stabelo,5_ar,5 år,3.75,https://www.compricer.se/bolan/
-19706,2026-11-28T13:48:54.952402,2026-11-28,Swedbank,1_ar,1 år,3.62,https://www.finansportalen.se/bolan/
-19707,2026-11-28T13:48:54.953684,2026-11-28,Swedbank,2_ar,2 år,3.89,https://www.finansportalen.se/bolan/
-19708,2026-11-28T13:48:50.688614,2026-11-28,Swedbank,3_ar,3 år,3.34,https://www.compricer.se/bolan/
-19705,2026-11-28T13:48:54.951132,2026-11-28,Swedbank,3_man,3 månader,4.14,https://www.finansportalen.se/bolan/
-19709,2026-11-28T13:48:50.689866,2026-11-28,Swedbank,5_ar,5 år,3.75,https://www.compricer.se/bolan/
+19697,2026-11-28T15:19:47.225809,2026-11-28,Danske Bank,1_ar,1 år,3.54,https://www.finansportalen.se/bolan/
+19698,2026-11-28T15:19:47.227188,2026-11-28,Danske Bank,2_ar,2 år,3.84,https://www.finansportalen.se/bolan/
+19699,2026-11-28T15:19:43.367681,2026-11-28,Danske Bank,3_ar,3 år,3.54,https://www.compricer.se/bolan/
+19696,2026-11-28T15:19:47.224470,2026-11-28,Danske Bank,3_man,3 månader,4.09,https://www.finansportalen.se/bolan/
+19700,2026-11-28T15:19:43.368881,2026-11-28,Danske Bank,5_ar,5 år,3.71,https://www.compricer.se/bolan/
+19737,2026-11-28T15:19:47.233488,2026-11-28,Handelsbanken,1_ar,1 år,3.69,https://www.finansportalen.se/bolan/
+19738,2026-11-28T15:19:47.234712,2026-11-28,Handelsbanken,2_ar,2 år,3.94,https://www.finansportalen.se/bolan/
+19736,2026-11-28T15:19:47.232297,2026-11-28,Handelsbanken,3_man,3 månader,4.19,https://www.finansportalen.se/bolan/
+19692,2026-11-28T15:19:47.214215,2026-11-28,Hypoteket,1_ar,1 år,3.99,https://www.finansportalen.se/bolan/
+19693,2026-11-28T15:19:47.215560,2026-11-28,Hypoteket,2_ar,2 år,4.3,https://www.finansportalen.se/bolan/
+19694,2026-11-28T15:19:43.361535,2026-11-28,Hypoteket,3_ar,3 år,3.64,https://www.compricer.se/bolan/
+19691,2026-11-28T15:19:47.213019,2026-11-28,Hypoteket,3_man,3 månader,3.41,https://www.finansportalen.se/bolan/
+19695,2026-11-28T15:19:43.362744,2026-11-28,Hypoteket,5_ar,5 år,3.73,https://www.compricer.se/bolan/
+19725,2026-11-28T15:19:47.218156,2026-11-28,ICA Banken,1_ar,1 år,4.19,https://www.finansportalen.se/bolan/
+19726,2026-11-28T15:19:47.219476,2026-11-28,ICA Banken,2_ar,2 år,4.69,https://www.finansportalen.se/bolan/
+19724,2026-11-28T15:19:47.216785,2026-11-28,ICA Banken,3_man,3 månader,3.73,https://www.finansportalen.se/bolan/
+19743,2026-11-28T15:19:47.240988,2026-11-28,Länsförsäkringar,1_ar,1 år,3.74,https://www.finansportalen.se/bolan/
+19744,2026-11-28T15:19:47.245284,2026-11-28,Länsförsäkringar,2_ar,2 år,3.99,https://www.finansportalen.se/bolan/
+19742,2026-11-28T15:19:47.239767,2026-11-28,Länsförsäkringar,3_man,3 månader,4.19,https://www.finansportalen.se/bolan/
+19719,2026-11-28T15:19:47.210424,2026-11-28,SBAB,1_ar,1 år,3.72,https://www.finansportalen.se/bolan/
+19720,2026-11-28T15:19:47.211776,2026-11-28,SBAB,2_ar,2 år,3.94,https://www.finansportalen.se/bolan/
+19718,2026-11-28T15:19:47.208963,2026-11-28,SBAB,3_man,3 månader,3.37,https://www.finansportalen.se/bolan/
+19711,2026-11-28T15:19:47.237120,2026-11-28,SEB,1_ar,1 år,3.64,https://www.finansportalen.se/bolan/
+19712,2026-11-28T15:19:47.238551,2026-11-28,SEB,2_ar,2 år,3.89,https://www.finansportalen.se/bolan/
+19713,2026-11-28T15:19:43.385289,2026-11-28,SEB,3_ar,3 år,3.47,https://www.compricer.se/bolan/
+19710,2026-11-28T15:19:47.235930,2026-11-28,SEB,3_man,3 månader,4.19,https://www.finansportalen.se/bolan/
+19714,2026-11-28T15:19:43.386493,2026-11-28,SEB,5_ar,5 år,3.66,https://www.compricer.se/bolan/
+19687,2026-11-28T15:19:47.222053,2026-11-28,Skandia,1_ar,1 år,4.25,https://www.finansportalen.se/bolan/
+19688,2026-11-28T15:19:47.223289,2026-11-28,Skandia,2_ar,2 år,4.47,https://www.finansportalen.se/bolan/
+19689,2026-11-28T15:19:43.354435,2026-11-28,Skandia,3_ar,3 år,3.75,https://www.compricer.se/bolan/
+19686,2026-11-28T15:19:47.220784,2026-11-28,Skandia,3_man,3 månader,3.8,https://www.finansportalen.se/bolan/
+19690,2026-11-28T15:19:43.356246,2026-11-28,Skandia,5_ar,5 år,3.76,https://www.compricer.se/bolan/
+19701,2026-11-28T15:19:47.206380,2026-11-28,Stabelo,1_ar,1 år,3.18,https://www.finansportalen.se/bolan/
+19702,2026-11-28T15:19:47.207655,2026-11-28,Stabelo,2_ar,2 år,3.57,https://www.finansportalen.se/bolan/
+19703,2026-11-28T15:19:43.373042,2026-11-28,Stabelo,3_ar,3 år,3.47,https://www.compricer.se/bolan/
+19685,2026-11-28T15:19:47.204563,2026-11-28,Stabelo,3_man,3 månader,2.9,https://www.finansportalen.se/bolan/
+19704,2026-11-28T15:19:43.374263,2026-11-28,Stabelo,5_ar,5 år,3.75,https://www.compricer.se/bolan/
+19706,2026-11-28T15:19:47.229683,2026-11-28,Swedbank,1_ar,1 år,3.62,https://www.finansportalen.se/bolan/
+19707,2026-11-28T15:19:47.230958,2026-11-28,Swedbank,2_ar,2 år,3.89,https://www.finansportalen.se/bolan/
+19708,2026-11-28T15:19:43.379162,2026-11-28,Swedbank,3_ar,3 år,3.34,https://www.compricer.se/bolan/
+19705,2026-11-28T15:19:47.228443,2026-11-28,Swedbank,3_man,3 månader,4.14,https://www.finansportalen.se/bolan/
+19709,2026-11-28T15:19:43.380518,2026-11-28,Swedbank,5_ar,5 år,3.75,https://www.compricer.se/bolan/
 19577,2026-11-27T16:27:13.458504,2026-11-27,Danske Bank,1_ar,1 år,3.54,https://www.finansportalen.se/bolan/
 19578,2026-11-27T16:27:13.459710,2026-11-27,Danske Bank,2_ar,2 år,3.84,https://www.finansportalen.se/bolan/
 19579,2026-11-27T16:27:09.410215,2026-11-27,Danske Bank,3_ar,3 år,3.54,https://www.compricer.se/bolan/
