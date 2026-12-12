@@ -1,4 +1,7 @@
 id,created_at,warning_date,category,bank,period_key,message,severity,acknowledged
+2993,2026-12-12T21:55:35.313738,2026-12-12,BANK_MARGIN_INCREASING,Stabelo,3_man,"Stabelo (3_man): bankens marginal har ökat med 0.24 pp de senaste 30 dagarna (listränta +0.24 pp, styrränta +0.00 pp)",WARNING,0
+2992,2026-12-12T21:55:35.312885,2026-12-12,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
+2991,2026-12-12T21:55:35.311181,2026-12-12,BANK_MARGIN_INCREASING,ICA Banken,3_man,"ICA Banken (3_man): bankens marginal har ökat med 0.25 pp de senaste 30 dagarna (listränta +0.25 pp, styrränta +0.00 pp)",WARNING,0
 2990,2026-12-12T20:21:23.711327,2026-12-12,BANK_MARGIN_INCREASING,Stabelo,3_man,"Stabelo (3_man): bankens marginal har ökat med 0.24 pp de senaste 30 dagarna (listränta +0.24 pp, styrränta +0.00 pp)",WARNING,0
 2989,2026-12-12T20:21:23.710034,2026-12-12,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
 2988,2026-12-12T20:21:23.707365,2026-12-12,BANK_MARGIN_INCREASING,ICA Banken,3_man,"ICA Banken (3_man): bankens marginal har ökat med 0.25 pp de senaste 30 dagarna (listränta +0.25 pp, styrränta +0.00 pp)",WARNING,0
@@ -996,6 +999,3 @@ id,created_at,warning_date,category,bank,period_key,message,severity,acknowledge
 1996,2026-11-06T12:41:11.586163,2026-11-06,BANK_MARGIN_INCREASING,Handelsbanken,3_man,"Handelsbanken (3_man): bankens marginal har ökat med 0.25 pp de senaste 30 dagarna (listränta +0.25 pp, styrränta +0.00 pp)",WARNING,0
 1995,2026-11-06T12:41:11.584547,2026-11-06,BANK_MARGIN_INCREASING,Danske Bank,5_ar,"Danske Bank (5_ar): bankens marginal har ökat med 0.36 pp de senaste 30 dagarna (listränta +0.36 pp, styrränta +0.00 pp)",WARNING,0
 1994,2026-11-06T12:41:11.582526,2026-11-06,BANK_MARGIN_INCREASING,Danske Bank,3_ar,"Danske Bank (3_ar): bankens marginal har ökat med 0.30 pp de senaste 30 dagarna (listränta +0.30 pp, styrränta +0.00 pp)",WARNING,0
-1993,2026-11-05T14:26:52.630911,2026-11-05,BANK_MARGIN_INCREASING,Swedbank,3_man,"Swedbank (3_man): bankens marginal har ökat med 0.25 pp de senaste 30 dagarna (listränta +0.25 pp, styrränta +0.00 pp)",WARNING,0
-1992,2026-11-05T14:26:52.629739,2026-11-05,BANK_MARGIN_INCREASING,Stabelo,5_ar,"Stabelo (5_ar): bankens marginal har ökat med 0.25 pp de senaste 30 dagarna (listränta +0.25 pp, styrränta +0.00 pp)",WARNING,0
-1991,2026-11-05T14:26:52.628568,2026-11-05,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.10 pp de senaste 30 dagarna (listränta +0.10 pp, styrränta +0.00 pp)",WARNING,0
