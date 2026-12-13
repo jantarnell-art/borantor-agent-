@@ -1,7 +1,7 @@
 id,collected_at,rate_date,series_key,series_label,rate,source
-2088,2026-12-12T21:55:35.212371,2026-12-11,gov_bond_2y,Statsobligation 2 år,2.69,https://api.riksbank.se/swea/v1/observations/SEGVB2YC
-2089,2026-12-12T21:55:35.213257,2026-12-11,gov_bond_5y,Statsobligation 5 år,2.69,https://api.riksbank.se/swea/v1/observations/SEGVB5YC
-2081,2026-12-12T21:55:35.210576,2026-12-11,policy_rate,Riksbankens styrränta,2.0,https://api.riksbank.se/swea/v1/observations/SECBREPOEFF
+2088,2026-12-13T19:41:42.415427,2026-12-11,gov_bond_2y,Statsobligation 2 år,2.69,https://api.riksbank.se/swea/v1/observations/SEGVB2YC
+2089,2026-12-13T19:41:42.416149,2026-12-11,gov_bond_5y,Statsobligation 5 år,2.69,https://api.riksbank.se/swea/v1/observations/SEGVB5YC
+2081,2026-12-13T19:41:42.413995,2026-12-11,policy_rate,Riksbankens styrränta,2.0,https://api.riksbank.se/swea/v1/observations/SECBREPOEFF
 2082,2026-12-11T23:09:29.839268,2026-12-10,gov_bond_2y,Statsobligation 2 år,2.708,https://api.riksbank.se/swea/v1/observations/SEGVB2YC
 2083,2026-12-11T23:09:29.841082,2026-12-10,gov_bond_5y,Statsobligation 5 år,2.713,https://api.riksbank.se/swea/v1/observations/SEGVB5YC
 2075,2026-12-10T22:18:11.203283,2026-12-10,policy_rate,Riksbankens styrränta,2.0,https://api.riksbank.se/swea/v1/observations/SECBREPOEFF
