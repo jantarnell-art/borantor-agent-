@@ -1,4 +1,5 @@
 id,created_at,warning_date,category,bank,period_key,message,severity,acknowledged
+3016,2026-12-22T12:22:53.953872,2026-12-22,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
 3015,2026-12-21T14:46:24.876495,2026-12-21,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
 3014,2026-12-21T12:32:24.627397,2026-12-21,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
 3013,2026-12-20T11:54:08.774381,2026-12-20,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
@@ -998,4 +999,3 @@ id,created_at,warning_date,category,bank,period_key,message,severity,acknowledge
 2019,2026-11-06T14:03:06.735347,2026-11-06,BANK_MARGIN_INCREASING,Skandia,5_ar,"Skandia (5_ar): bankens marginal har ökat med 0.24 pp de senaste 30 dagarna (listränta +0.24 pp, styrränta +0.00 pp)",WARNING,0
 2018,2026-11-06T14:03:06.734199,2026-11-06,BANK_MARGIN_INCREASING,Skandia,3_ar,"Skandia (3_ar): bankens marginal har ökat med 0.27 pp de senaste 30 dagarna (listränta +0.27 pp, styrränta +0.00 pp)",WARNING,0
 2017,2026-11-06T14:03:06.732995,2026-11-06,BANK_MARGIN_INCREASING,SEB,5_ar,"SEB (5_ar): bankens marginal har ökat med 0.37 pp de senaste 30 dagarna (listränta +0.37 pp, styrränta +0.00 pp)",WARNING,0
-2016,2026-11-06T14:03:06.731786,2026-11-06,BANK_MARGIN_INCREASING,SEB,3_man,"SEB (3_man): bankens marginal har ökat med 0.25 pp de senaste 30 dagarna (listränta +0.25 pp, styrränta +0.00 pp)",WARNING,0
