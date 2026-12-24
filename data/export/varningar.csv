@@ -1,4 +1,5 @@
 id,created_at,warning_date,category,bank,period_key,message,severity,acknowledged
+3020,2026-12-24T12:04:12.013542,2026-12-24,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
 3019,2026-12-23T13:29:24.375756,2026-12-23,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
 3018,2026-12-23T11:58:26.071472,2026-12-23,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
 3017,2026-12-22T13:48:08.176630,2026-12-22,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
@@ -998,4 +999,3 @@ id,created_at,warning_date,category,bank,period_key,message,severity,acknowledge
 2023,2026-11-06T14:03:06.741128,2026-11-06,BANK_MARGIN_INCREASING,Swedbank,3_man,"Swedbank (3_man): bankens marginal har ökat med 0.25 pp de senaste 30 dagarna (listränta +0.25 pp, styrränta +0.00 pp)",WARNING,0
 2022,2026-11-06T14:03:06.739828,2026-11-06,BANK_MARGIN_INCREASING,Stabelo,5_ar,"Stabelo (5_ar): bankens marginal har ökat med 0.25 pp de senaste 30 dagarna (listränta +0.25 pp, styrränta +0.00 pp)",WARNING,0
 2021,2026-11-06T14:03:06.738460,2026-11-06,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.10 pp de senaste 30 dagarna (listränta +0.10 pp, styrränta +0.00 pp)",WARNING,0
-2020,2026-11-06T14:03:06.736935,2026-11-06,BANK_MARGIN_INCREASING,Stabelo,2_ar,"Stabelo (2_ar): bankens marginal har ökat med 0.20 pp de senaste 30 dagarna (listränta +0.20 pp, styrränta +0.00 pp)",WARNING,0
