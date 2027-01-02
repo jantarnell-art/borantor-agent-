@@ -1,4 +1,5 @@
 id,created_at,warning_date,category,bank,period_key,message,severity,acknowledged
+3038,2027-01-02T11:55:22.937232,2027-01-02,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
 3037,2027-01-01T14:49:34.784179,2027-01-01,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
 3036,2027-01-01T13:22:25.766402,2027-01-01,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
 3035,2026-12-31T14:12:44.397945,2026-12-31,BANK_MARGIN_INCREASING,Stabelo,3_ar,"Stabelo (3_ar): bankens marginal har ökat med 0.26 pp de senaste 30 dagarna (listränta +0.26 pp, styrränta +0.00 pp)",WARNING,0
@@ -998,4 +999,3 @@ id,created_at,warning_date,category,bank,period_key,message,severity,acknowledge
 2041,2026-11-07T12:46:52.421332,2026-11-07,BANK_MARGIN_INCREASING,Hypoteket,3_ar,"Hypoteket (3_ar): bankens marginal har ökat med 0.38 pp de senaste 30 dagarna (listränta +0.38 pp, styrränta +0.00 pp)",WARNING,0
 2040,2026-11-07T12:46:52.419810,2026-11-07,BANK_MARGIN_INCREASING,Handelsbanken,3_man,"Handelsbanken (3_man): bankens marginal har ökat med 0.25 pp de senaste 30 dagarna (listränta +0.25 pp, styrränta +0.00 pp)",WARNING,0
 2039,2026-11-07T12:46:52.418228,2026-11-07,BANK_MARGIN_INCREASING,Danske Bank,5_ar,"Danske Bank (5_ar): bankens marginal har ökat med 0.36 pp de senaste 30 dagarna (listränta +0.36 pp, styrränta +0.00 pp)",WARNING,0
-2038,2026-11-07T12:46:52.415741,2026-11-07,BANK_MARGIN_INCREASING,Danske Bank,3_ar,"Danske Bank (3_ar): bankens marginal har ökat med 0.30 pp de senaste 30 dagarna (listränta +0.30 pp, styrränta +0.00 pp)",WARNING,0
